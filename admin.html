@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>
+        Owner Dashboard | RhinoStrength's Gym
+    </title>
+
+    <meta
+        name="robots"
+        content="noindex, nofollow, noarchive"
+    >
+
+    <meta
+        name="theme-color"
+        content="#050505"
+    >
+
+    <link
+        rel="preconnect"
+        href="https://fonts.googleapis.com"
+    >
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+
+    <script
+        src="admin.js"
+        defer
+    ></script>
+
+</head>
+
+
+<body class="admin-body">
+
+
+    <div class="admin-shell">
+
+
+        <header class="admin-topbar">
+
+
+            <a
+                class="brand"
+                href="index.html"
+                aria-label="RhinoStrength's Gym home"
+            >
+
+                <span class="brand-mark">
+                    R
+                </span>
+
+                <span class="brand-text">
+
+                    <strong>
+                        RhinoStrength's
+                    </strong>
+
+                    <small>
+                        Owner dashboard
+                    </small>
+
+                </span>
+
+            </a>
+
+
+            <div class="admin-topbar-actions">
+
+
+                <a
+                    class="button button-secondary"
+                    href="index.html"
+                >
+                    View Website
+                </a>
+
+
+                <button
+                    class="button button-primary"
+                    id="admin-logout-button"
+                    type="button"
+                    hidden
+                >
+                    Log Out
+                </button>
+
+
+            </div>
+
+
+        </header>
+
+
+        <main class="admin-main">
+
+
+            <section
+                class="admin-auth-card"
+                id="admin-login-panel"
+            >
+
+
+                <p class="eyebrow">
+                    Private access
+                </p>
+
+
+                <h1>
+                    Owner dashboard
+                </h1>
+
+
+                <p>
+                    Enter the owner password to view
+                    website inquiries.
+                </p>
+
+
+                <form
+                    id="admin-login-form"
+                    novalidate
+                >
+
+
+                    <label
+                        class="field-group"
+                        for="admin-password"
+                    >
+
+                        <span>
+                            Password
+                        </span>
+
+
+                        <input
+                            id="admin-password"
+                            name="password"
+                            type="password"
+                            autocomplete="current-password"
+                            required
+                        >
+
+
+                    </label>
+
+
+                    <div class="form-actions">
+
+
+                        <button
+                            class="button button-primary"
+                            type="submit"
+                            data-login-button
+                        >
+                            Sign In
+                        </button>
+
+
+                        <p
+                            class="form-status"
+                            id="admin-login-status"
+                            role="status"
+                            aria-live="polite"
+                        ></p>
+
+
+                    </div>
+
+
+                </form>
+
+
+            </section>
+
+
+            <section
+                class="admin-dashboard"
+                id="admin-dashboard"
+                hidden
+            >
+
+
+                <div class="admin-dashboard-heading">
+
+
+                    <div>
+
+
+                        <p class="eyebrow">
+                            Website inquiries
+                        </p>
+
+
+                        <h1>
+                            Inquiry dashboard
+                        </h1>
+
+
+                    </div>
+
+
+                    <span
+                        class="admin-count"
+                        id="admin-count"
+                    >
+                        0 inquiries
+                    </span>
+
+
+                </div>
+
+
+                <div
+                    class="admin-stat-grid"
+                    aria-label="Inquiry summary"
+                >
+
+
+                    <article class="admin-stat-card">
+
+                        <strong id="stat-new">
+                            0
+                        </strong>
+
+                        <span>
+                            New
+                        </span>
+
+                    </article>
+
+
+                    <article class="admin-stat-card">
+
+                        <strong id="stat-contacted">
+                            0
+                        </strong>
+
+                        <span>
+                            Contacted
+                        </span>
+
+                    </article>
+
+
+                    <article class="admin-stat-card">
+
+                        <strong id="stat-closed">
+                            0
+                        </strong>
+
+                        <span>
+                            Closed
+                        </span>
+
+                    </article>
+
+
+                </div>
+
+
+                <p
+                    class="admin-loading"
+                    id="admin-loading"
+                >
+                    Loading inquiries...
+                </p>
+
+
+                <div
+                    class="admin-list"
+                    id="admin-inquiry-list"
+                ></div>
+
+
+            </section>
+
+
+        </main>
+
+
+    </div>
+
+
+</body>
+</html>
